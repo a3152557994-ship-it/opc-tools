@@ -446,3 +446,7 @@ html, body {
   font-size: 12.5px;
   margin: 4px 0 8px;
 }
+
+.tpl-grid > * { min-width: 0; overflow-wrap: anywhere; }
+.tpl-grid .tpl-pre { overflow-x: auto; max-width: 100%; }
+.tpl-grid button { white-space: normal; max-width: 100%; }

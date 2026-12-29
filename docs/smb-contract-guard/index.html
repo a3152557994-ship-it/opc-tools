@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>小微商家合同「12大霸王条款排雷器 + 4套防坑补充协议包」｜100% 免费本地隐私自检</title>
+  <title>小微商家合同阅读辅助 · 条款核对清单与参考模板</title>
   <meta name="description" content="专为个体户、实体档口、电商小微商家打造的商铺租赁转让、软件设计外包、达人主播带货、兼职劳务合同霸王条款秒级标红自查与商业谈判话术工具（100% 免费开放，免注册免激活码，纯浏览器本地运行不上传合同文本；仅供商业常识参考，不构成执业律师法律意见）。" />
   <link rel="canonical" href="https://a3152557994-ship-it.github.io/opc-tools/smb-contract-guard/" />
   <link rel="stylesheet" href="./style.css" />
@@ -31,50 +31,50 @@
   <div class="container">
     <header class="hero-bar">
       <div>
-        <div style="font-size:12px;font-weight:800;color:#6ee7b7;letter-spacing:0.04em;">🎉 100% 免费全开放 · 免注册免激活码 · 纯本地运行合同零上传</div>
-        <h1 class="hero-title">小微商家合同「12 大霸王条款」秒级排雷器</h1>
+        <div style="font-size:12px;font-weight:800;color:#6ee7b7;letter-spacing:0.04em;">先看示例 · 在本机处理</div>
+        <h1 class="hero-title">合同里，哪些句子值得再问一遍？</h1>
         <p class="hero-sub">
-          粘贴房东、二房东、外包公司或 MCN 机构发来的合同文本，1 秒标红不对等深坑，零门槛直接复制「全部 12 类微信谈判修改话术 + 4 套优先效力补充协议」！
+          选一份示例，试着把付款时间、违约条件和双方责任找出来。工具按文字提示复核位置，未标出的段落也要读。请勿粘贴敏感内容。
         </p>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-        <a href="https://a3152557994-ship-it.github.io/opc-tools/" class="secondary-btn" style="text-decoration:none;font-size:12.5px;">← 全站 18 款免费工具</a>
-        <a href="#backend-hub" class="unlock-btn unlocked" style="text-decoration:none;font-size:12.5px;">✓ 全套话术与4份协议已免费解锁 · 定制合作</a>
+        <a href="https://a3152557994-ship-it.github.io/opc-tools/" class="secondary-btn" style="text-decoration:none;font-size:12.5px;">← 返回工具目录</a>
+        <a href="#backend-hub" class="unlock-btn unlocked" style="text-decoration:none;font-size:12.5px;">查看四份参考模板与定制信息</a>
       </div>
     </header>
 
     <div class="sample-strip">
-      <span style="font-size:12.5px;color:#94a3b8;font-weight:700;">一键载入高发踩坑合同实测：</span>
+      <span style="font-size:12.5px;color:#94a3b8;font-weight:700;">挑一份示例合同</span>
       <div id="sampleButtons" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
     </div>
 
     <div class="workspace-grid">
       <section class="panel">
         <h2 class="panel-title">
-          <span>📄 第一步：粘贴对方发来的合同条文</span>
+          <span>第一步，查看或粘贴示例条款</span>
           <span style="font-size:11.5px;color:#94a3b8;font-weight:500;">实时本地扫描</span>
         </h2>
         <textarea id="contractInput" class="contract-textarea" placeholder="在此粘贴商铺租赁、软件设计外包、直播带货或兼职劳务合同全文..."></textarea>
         <div class="action-row">
-          <button type="button" class="primary-btn" id="btnRunScan">🔍 立即扫描标红霸王条款</button>
+          <button type="button" class="primary-btn" id="btnRunScan">标出需要复核的语句</button>
           <button type="button" class="secondary-btn" id="btnExportReport">📥 免费导出完整谈判修改清单 (.md)</button>
         </div>
 
-        <h3 style="font-size:14px;margin:16px 0 6px;color:#fca5a5;">🚩 原文霸王条款自动标红预览：</h3>
+        <h3 style="font-size:14px;margin:16px 0 6px;color:#fca5a5;">原文对照</h3>
         <div id="highlightedPreview" class="highlighted-box"></div>
       </section>
 
       <section class="panel">
         <h2 class="panel-title">
-          <span>⚖️ 第二步：逐条风险拆解与商业谈判替换话术</span>
-          <span style="font-size:11.5px;color:#6ee7b7;">✓ 全部 12 类完整话术零门槛直看</span>
+          <span>第二步，查看提示和沟通示例</span>
+          <span style="font-size:11.5px;color:#6ee7b7;">共 12 类示例</span>
         </h2>
         <div id="findingsContainer"></div>
       </section>
     </div>
 
     <section class="templates-section">
-      <h2 style="font-size:19px;margin:0 0 6px;">📋 第三步：4 套《优先效力防坑补充协议》免费下载与打印</h2>
+      <h2 style="font-size:19px;margin:0 0 6px;">第三步，查看四份参考模板</h2>
       <p style="font-size:13px;color:#94a3b8;margin:0 0 14px;">
         对方死活不肯改格式主合同怎么办？老生意人都用这一招：主合同照签，同步附签一页<strong>《补充协议》（明确约定“与原合同冲突之处一律以本补充协议为准”）</strong>！全部模板已免费全量开放下载：
       </p>
@@ -84,19 +84,19 @@
     <!-- 3-Way Backend Value-Add Hub -->
     <section class="templates-section" id="backend-hub" style="margin-top:24px;border:1px solid rgba(16,185,129,0.38);background:linear-gradient(180deg,rgba(16,185,129,0.08),rgba(15,23,42,0.92));">
       <div style="font-size:12px;font-weight:800;color:#6ee7b7;margin-bottom:4px;">ZERO PAYWALL · 零门槛免费工具生态</div>
-      <h2 style="font-size:19px;margin:0 0 8px;">🎉 全站 18 款效率与防封微工具 100% 免费开放（免注册·免激活码·纯本地隐私）</h2>
+      <h2 style="font-size:19px;margin:0 0 8px;">下载与合作</h2>
       <p style="font-size:13px;color:#cbd5e1;margin:0 0 14px;">
-        我们彻底取消了软件收费锁，所有扫描规则、谈判话术与补充协议 100% 免费直用。如需离线合集转存、企业专属风控/软件定制或云资源推荐，欢迎通过下方通道对接：
+        扫描规则、沟通示例和模板可免费使用。想把常见核对项整理成团队清单，可以单独咨询。
       </p>
       <div class="tpl-grid">
         <div class="tpl-card">
-          <strong style="font-size:14.5px;color:#f8fafc;">📥 1. 离线百宝箱一键转存（网盘拉新通道）</strong>
-          <p style="font-size:13px;color:#cbd5e1;margin:8px 0 12px;">免费领取全站 18 款离线单文件工具包、4 套可编辑防坑补充协议合集与 2026 开发者防封全书。</p>
-          <a href="https://a3152557994-ship-it.github.io/opc-tools/#vault-pack" target="_blank" rel="noopener" class="secondary-btn" style="text-decoration:none;display:inline-block;font-size:12.5px;">前往总站免费领离线百宝箱 →</a>
+          <strong style="font-size:14.5px;color:#f8fafc;">1. 离线资源</strong>
+          <p style="font-size:13px;color:#cbd5e1;margin:8px 0 12px;">目录里有可直接下载的资源，也有需要邮件索取的合集。先看说明，再选适合自己设备的版本。</p>
+          <a href="https://a3152557994-ship-it.github.io/opc-tools/#vault-pack" target="_blank" rel="noopener" class="secondary-btn" style="text-decoration:none;display:inline-block;font-size:12.5px;">查看下载方式 →</a>
         </div>
         <div class="tpl-card">
-          <strong style="font-size:14.5px;color:#fde68a;">🏢 2. 企业/个人省心定制代办（数创引擎工作室）</strong>
-          <p style="font-size:13px;color:#cbd5e1;margin:8px 0 10px;">承接企业专属合同/招投标审查规则私有化定制、微信/支付宝/抖音小程序、苹果原生 App 与自动化脚本定做。</p>
+          <strong style="font-size:14.5px;color:#fde68a;">2. 文档核对清单 · 数创引擎工作室</strong>
+          <p style="font-size:13px;color:#cbd5e1;margin:8px 0 10px;">如果团队经常重复核对同一组字段，先用虚构例子列出希望标出的项目。不用发送真实合同。</p>
           <div style="font-size:12px;color:#93c5fd;margin-bottom:10px;">
             官方邮箱：<code>3152557994@qq.com</code> / <code>a3152557994@gmail.com</code> ｜ 微信/QQ：<code>3152557994</code>
           </div>
@@ -107,10 +107,10 @@
           </div>
         </div>
         <div class="tpl-card">
-          <strong style="font-size:14.5px;color:#93c5fd;">☁️ 3. 严选开发者基础设施推荐 &amp; 开源赞赏</strong>
-          <p style="font-size:13px;color:#cbd5e1;margin:8px 0 12px;">企业合规云厂商赠金指引（AWS Bedrock / Vertex）、静态住宅原生网络排雷指南与 GitHub 开源社区 Star 支持。</p>
+          <strong style="font-size:14.5px;color:#93c5fd;">3. 推荐资料与开源支持</strong>
+          <p style="font-size:13px;color:#cbd5e1;margin:8px 0 12px;">部分推荐链接可能让工作室获得佣金，使用前请查看对方的条件。</p>
           <div style="display:flex;flex-wrap:wrap;gap:6px;">
-            <a href="https://a3152557994-ship-it.github.io/claude-guard/#guides" target="_blank" rel="noopener" class="secondary-btn" style="text-decoration:none;font-size:12px;padding:6px 11px;">合规云与网络指南 →</a>
+            <a href="https://a3152557994-ship-it.github.io/claude-guard/#guides" target="_blank" rel="noopener" class="secondary-btn" style="text-decoration:none;font-size:12px;padding:6px 11px;">查看参考资料 →</a>
             <a href="https://github.com/a3152557994-ship-it" target="_blank" rel="noopener" class="secondary-btn" style="text-decoration:none;font-size:12px;padding:6px 11px;">⭐ GitHub 开源主页</a>
           </div>
         </div>

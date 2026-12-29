@@ -29,21 +29,25 @@ const ALL_18_SLUGS = [
   "safari-clean-speed"
 ];
 
-test("opc-tools hub unlocks all 18 web/CLI tools 100% free, separates 7 iOS App Store apps, and exposes 3-way backend monetization", () => {
+test("hub lists 18 tools, separates app availability and pricing, and keeps the contact routes", () => {
   const html = fs.readFileSync(path.join(root, "docs/index.html"), "utf8");
   const llms = fs.readFileSync(path.join(root, "docs/llms.txt"), "utf8");
   const smbHtml = fs.readFileSync(path.join(root, "docs/smb-contract-guard/index.html"), "utf8");
 
-  // 1. Zero upfront paywall / OPC1. lock & 100% Free open-access messaging
-  assert.ok(html.includes("18 款效率与防封微工具 100% 免费开放"), "index.html must highlight 18 tools 100% free open access");
-  assert.ok(llms.includes("100% Free & Fully Unlocked"), "llms.txt must document 100% Free & Fully Unlocked");
+  // A free sample is not a promise that every linked product is free.
+  assert.match(html, /18 款网页与本地工具/);
+  assert.match(html, /费用以工具页为准/);
+  assert.match(llms, /optional paid tiers/);
+  assert.match(html, /Some recommendations may earn a commission/);
+  assert.doesNotMatch(html, /18 款效率与防封微工具 100% 免费开放/);
+  assert.doesNotMatch(llms, /100% Free & Fully Unlocked/);
   for (const [label, content] of [["hub", html], ["llms", llms], ["smb-contract-guard", smbHtml]]) {
     assert.ok(!content.includes("OPC1."), `${label} must not require OPC1. activation codes`);
     assert.ok(!content.includes("¥39"), `${label} must not contain ¥39 bundle paywall`);
     assert.ok(!content.includes("168"), `${label} must not contain legacy ¥168 price`);
   }
 
-  // 2. Exact 18 free web/CLI tools listed in TOOLS & llms.txt
+  // 2. Exact 18 web/CLI tools listed in TOOLS & llms.txt
   const slugMatches = [...html.matchAll(/\{\s*id:\s*"[^"]+",\s*slug:\s*"([^"]+)"/g)].map(m => m[1]);
   assert.equal(slugMatches.length, 18, `Expected 18 tools in TOOLS, got ${slugMatches.length}`);
   assert.deepEqual(slugMatches, ALL_18_SLUGS);
@@ -54,7 +58,7 @@ test("opc-tools hub unlocks all 18 web/CLI tools 100% free, separates 7 iOS App 
 
   // 3. CleanShield & iOS native suite strictly separated from web TOOLS
   assert.ok(!slugMatches.includes("clean-shield"), "clean-shield must not be inside web TOOLS array");
-  assert.ok(html.includes("苹果 App Store 官方原生软件"), "must include dedicated App Store native section");
+  assert.ok(html.includes("iPhone 应用和网页试用"), "must include dedicated App Store native section");
   for (const appSlug of ["clean-shield", "purescan", "waitcam", "cupsnap", "flatbill", "miledeck", "flatshift"]) {
     assert.ok(html.includes(`/${appSlug}/`), `iOS section missing ${appSlug}`);
   }
@@ -63,13 +67,13 @@ test("opc-tools hub unlocks all 18 web/CLI tools 100% free, separates 7 iOS App 
   assert.ok(html.includes('data-cat="all" type="button">全部 (18)</button>'));
   assert.ok(html.includes('data-cat="dev" type="button">开发者与 AI Agent (5)</button>'));
   assert.ok(html.includes('data-cat="b2b" type="button">跨境电商与 B2B 排雷 (3)</button>'));
-  assert.ok(html.includes('data-cat="doc" type="button">办公印章·发票·合同·论文 (5)</button>'));
+  assert.ok(html.includes('data-cat="doc" type="button">文件表格·签章·发票·合同·试卷 (5)</button>'));
   assert.ok(html.includes('data-cat="life" type="button">考公证件·口播·声控净化 (5)</button>'));
 
   // 5. Three backend monetization channels + Studio contact + zero empty links or leaked local paths
-  assert.ok(html.includes("离线百宝箱一键转存"), "must include netdisk offline vault channel");
+  assert.ok(html.includes('id="vault-pack"'), "must include netdisk offline vault channel");
   assert.ok(html.includes("数创引擎工作室"), "must include B2B custom studio channel");
-  assert.ok(html.includes("严选开发者基础设施推荐"), "must include affiliate & sponsor channel");
+  assert.ok(html.includes("参考资料与开源支持"), "must include affiliate & sponsor channel");
 
   for (const [label, content] of [["hub", html], ["smb-contract-guard", smbHtml]]) {
     assert.ok(content.includes("3152557994"), `${label} must include contact 3152557994`);
@@ -78,6 +82,13 @@ test("opc-tools hub unlocks all 18 web/CLI tools 100% free, separates 7 iOS App 
     assert.ok(!/href=["'](?:#|)["']/i.test(content), `${label} must have zero empty/# links`);
     assert.ok(!content.includes("/Users/wang"), `${label} must not leak local paths`);
   }
+
+  const entry = html.split('slug: "paper-clean"')[1].split("},")[0];
+  assert.match(entry, /试卷去笔迹/);
+  assert.match(entry, /worksheets/);
+  assert.match(llms.split("**PaperClean**")[1].split("\n")[0], /exam sheet/);
+  assert.doesNotMatch(entry, /论文|Thesis|Markdown/);
+  assert.match(html, /wang-builds\.github\.io\/portfolio\/card\//);
 
   assert.ok(html.includes(EXPECTED_PUBLIC_SPKI), "hub must retain canonical Ed25519 SPKI constant");
   const pubKey = crypto.createPublicKey({ key: Buffer.from(EXPECTED_PUBLIC_SPKI, "base64"), format: "der", type: "spki" });

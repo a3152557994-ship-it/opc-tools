@@ -19,7 +19,7 @@
 - **Agent-ShipKit** (#17): https://a3152557994-ship-it.github.io/agent-shipkit/ — Full 6 production SKILL.md workflows & zero-dep CLI toolkit for Claude Code / Cursor (100% Free).
 - **Shopify FAQ-GEO** (#18): https://a3152557994-ship-it.github.io/shopify-faq-geo/ — Buyer review objection clustering into EN/DE/JP conversion FAQs, JSON-LD & Shopify OS 2.0 `.liquid` (100% Free).
 - **BidGuard (.docx Checker)** (#20): https://a3152557994-ship-it.github.io/bid-docx-checker/ — 100% browser-local `.docx` tender disqualification auditor catching all RMB case mismatches, header leaks & schedule conflicts (100% Free).
-- **PaperClean** (#11): https://a3152557994-ship-it.github.io/paper-clean/ — Unlimited local academic thesis & official document AI artifact / zero-width character sanitizer (100% Free).
+- **PaperClean** (#11): https://a3152557994-ship-it.github.io/paper-clean/ — Preview pen-mark removal on a sample exam sheet, add room for answers and prepare A4 pages. Check colored print against the original.
 - **Exam Trap Cards** (#12): https://a3152557994-ship-it.github.io/exam-trap-cards/ — Full unlocked civil-service exam high-frequency trap flashcard deck & mistake exporter (100% Free).
 - **Silicon Brief** (#14): https://a3152557994-ship-it.github.io/silicon-brief/ — Bilingual Silicon Valley AI founder signal feed with full archive search & Markdown export (100% Free).
 - **Safari Clean & Speed** (#15): https://a3152557994-ship-it.github.io/safari-clean-speed/ — Custom iOS/macOS Safari distraction cleaner, copy unlocker & video speed userscript generator (100% Free).
