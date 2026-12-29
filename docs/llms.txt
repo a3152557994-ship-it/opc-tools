@@ -5,24 +5,24 @@
 
 ## 18 Web, Extension & CLI Micro-Tools
 
-- **Claude-Guard** (#00): https://a3152557994-ship-it.github.io/claude-guard/ — 10-second local Claude ban-risk radar (ASN/WebRTC/timezone mismatch), Claude Code 5-provider switcher (`cc-switch`), and Chrome/Edge MV3 unlimited encrypted chat backup vault (100% Free).
-- **Call-Guard** (#21): https://a3152557994-ship-it.github.io/call-guard/ — Hands-free voice call answer & family whitelist auto-speaker configurator (Honor MagicOS, HarmonyOS, HyperOS, ColorOS, OriginOS, iOS 18) with full MacroDroid/Tasker/ADB kit (100% Free).
-- **Agent-Guard** (#01): https://a3152557994-ship-it.github.io/agent-guard/ — Local AI coding agent token cost audit & automated `watch` SIGSTOP runaway loop circuit breaker (100% Free).
-- **GEO-Doctor** (#02): https://a3152557994-ship-it.github.io/geo-doctor/ — 12-point ChatGPT store visibility audit + instant `llms.txt` & JSON-LD repair bundle (100% Free self-serve; optional $199 / ¥499 Done-For-You deployment).
-- **IDPhoto-KB** (#03): https://a3152557994-ship-it.github.io/idphoto-kb/ — Civil-service & teacher exam photo cropper with exact KB range compression & watermark-free 6-inch 8-up print layout (100% Free).
+- **Claude-Guard** (#00): https://a3152557994-ship-it.github.io/claude-guard/ — Review browser and network checks. They cannot tell you how a service will treat an account.
+- **Call-Guard** (#21): https://a3152557994-ship-it.github.io/call-guard/ — Check the options for your device. Before enabling hands-free calls, check whether unknown callers could be answered.
+- **Agent-Guard** (#01): https://a3152557994-ship-it.github.io/agent-guard/ — Look for repeated errors in local coding sessions before deciding whether to pause a task.
+- **GEO-Doctor** (#02): https://a3152557994-ship-it.github.io/geo-doctor/ — Check indexing settings and structured data. These checks cannot guarantee visibility or ranking.
+- **IDPhoto-KB** (#03): https://a3152557994-ship-it.github.io/idphoto-kb/ — Set the requested dimensions and file size, change the background and inspect the result before submitting.
 - **Store-Radar MCP** (#04): https://a3152557994-ship-it.github.io/store-radar-mcp/ — Free web sample, optional one-time and recurring plans. Confirm scope and renewal terms before buying.
-- **Edge Table Cleaner** (#05): https://a3152557994-ship-it.github.io/edge-table-cleaner/ — Offline HTML rowspan/colspan table unmerger & multi-page XLSX/CSV exporter for Web + MV3 Extension (100% Free).
-- **Seal-PDF** (#07): https://a3152557994-ship-it.github.io/seal-pdf/ — Watermark-free local handwritten signature alpha extraction, transparent seal & multi-page straddle stamp tool (100% Free).
-- **Invoice-A4** (#08): https://a3152557994-ship-it.github.io/invoice-a4/ — Unlimited zero-login electronic invoice deduplication ledger & 2-up A4 reimbursement print builder (100% Free).
-- **Island-Prompter** (#10): https://a3152557994-ship-it.github.io/island-prompter/ — Unlimited camera-aligned Picture-in-Picture floating teleprompter with local Web Speech voice tracking (100% Free).
-- **SMB Contract Guard** (#16): https://a3152557994-ship-it.github.io/opc-tools/smb-contract-guard/ — Small-business contract 12 unfair-clause scanner & 4 supplemental negotiation templates (100% Free, commercial reference).
-- **Agent-ShipKit** (#17): https://a3152557994-ship-it.github.io/agent-shipkit/ — Full 6 production SKILL.md workflows & zero-dep CLI toolkit for Claude Code / Cursor (100% Free).
-- **Shopify FAQ-GEO** (#18): https://a3152557994-ship-it.github.io/shopify-faq-geo/ — Buyer review objection clustering into EN/DE/JP conversion FAQs, JSON-LD & Shopify OS 2.0 `.liquid` (100% Free).
-- **BidGuard (.docx Checker)** (#20): https://a3152557994-ship-it.github.io/bid-docx-checker/ — 100% browser-local `.docx` tender disqualification auditor catching all RMB case mismatches, header leaks & schedule conflicts (100% Free).
+- **Edge Table Cleaner** (#05): https://a3152557994-ship-it.github.io/edge-table-cleaner/ — Expand merged cells and remove repeated headers across pages. Check identifiers and amounts before export.
+- **Seal-PDF** (#07): https://a3152557994-ship-it.github.io/seal-pdf/ — Try a blank sample first. Use only authorized documents and signatures. Check every page before exporting.
+- **Invoice-A4** (#08): https://a3152557994-ship-it.github.io/invoice-a4/ — Compare invoice numbers and amounts in four sample entries, then export a PDF or CSV ledger.
+- **Island-Prompter** (#10): https://a3152557994-ship-it.github.io/island-prompter/ — Read two lines and adjust the position and pace. Speech following and picture-in-picture depend on the browser.
+- **SMB Contract Guard** (#16): https://a3152557994-ship-it.github.io/opc-tools/smb-contract-guard/ — Review sample wording about payments and responsibilities. Use the prompts as a reading aid and check the original.
+- **Agent-ShipKit** (#17): https://a3152557994-ship-it.github.io/agent-shipkit/ — Start with one guide and its checklist. The full package also includes Node.js command-line tools.
+- **Shopify FAQ-GEO** (#18): https://a3152557994-ship-it.github.io/shopify-faq-geo/ — Group recurring questions in sample reviews. Verify specifications and return terms before exporting draft answers.
+- **BidGuard (.docx Checker)** (#20): https://a3152557994-ship-it.github.io/bid-docx-checker/ — Inspect a sample .docx bid for inconsistent names, dates and totals. Verify each flagged item in the original.
 - **PaperClean** (#11): https://a3152557994-ship-it.github.io/paper-clean/ — Preview pen-mark removal on a sample exam sheet, add room for answers and prepare A4 pages. Check colored print against the original.
-- **Exam Trap Cards** (#12): https://a3152557994-ship-it.github.io/exam-trap-cards/ — Full unlocked civil-service exam high-frequency trap flashcard deck & mistake exporter (100% Free).
-- **Silicon Brief** (#14): https://a3152557994-ship-it.github.io/silicon-brief/ — Bilingual Silicon Valley AI founder signal feed with full archive search & Markdown export (100% Free).
-- **Safari Clean & Speed** (#15): https://a3152557994-ship-it.github.io/safari-clean-speed/ — Custom iOS/macOS Safari distraction cleaner, copy unlocker & video speed userscript generator (100% Free).
+- **Exam Trap Cards** (#12): https://a3152557994-ship-it.github.io/exam-trap-cards/ — Try a question and revisit mistakes. Progress is saved in this browser. Questions are in Chinese.
+- **Silicon Brief** (#14): https://a3152557994-ship-it.github.io/silicon-brief/ — Search past notes, switch language or listen. Export Markdown for your own notes.
+- **Safari Clean & Speed** (#15): https://a3152557994-ship-it.github.io/safari-clean-speed/ — Try reading, changing playback speed and clipping a note. Features vary by page and device.
 
 ## Backend Value-Add Services & Studio Contact (数创引擎工作室)
 1. **Offline Toolkit Vault**: Free offline bundle & playbook downloads (`https://a3152557994-ship-it.github.io/opc-tools/#vault-pack`).

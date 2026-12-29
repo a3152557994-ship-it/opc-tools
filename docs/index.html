@@ -347,12 +347,13 @@
 
     <section class="bundle-banner" id="freeBanner">
       <div>
-        <h2 id="bundleTitle" data-hub-en="Try a worked example" data-hub-zh="先用示例试一遍">先用示例试一遍</h2>
-        <p id="bundleDesc" data-hub-en="Check the free sample before buying. App availability, paid plans and asset licenses vary by product. For a repeat task, you can request a quote." data-hub-zh="网页试算、应用下载和完整素材包分开标注。只用一次，先试免费部分。定制流程或批量交付再询价。">网页试算、应用下载和完整素材包分开标注。只用一次，先试免费部分。定制流程或批量交付再询价。</p>
+        <h2 id="bundleTitle" data-hub-en="Three entries for ¥38. How many should stay?" data-hub-zh="三条记录都是 38 元，该留几张票？">三条记录都是 38 元，该留几张票？</h2>
+        <p id="bundleDesc" data-hub-en="I made four sample invoices. Check the numbers before removing a duplicate. No files needed. Samples are for practice only. See each product for pricing and terms." data-hub-zh="我做了四张模拟发票。先看票号，再决定删哪张。示例不用上传文件，不能用于报销。各工具的费用和使用条件请看对应页面。">我做了四张模拟发票。先看票号，再决定删哪张。示例不用上传文件，不能用于报销。各工具的费用和使用条件请看对应页面。</p>
       </div>
       <div class="bundle-actions">
-        <a class="btn-primary" href="#iosNativeZone" id="claimVaultBtn" data-hub-en="App previews" data-hub-zh="看应用和试算工具">看应用和试算工具</a>
-        <a class="btn-secondary" href="#custom-service" id="contactStudioBtn" data-hub-en="Request a quote" data-hub-zh="说明你的需求">说明你的需求</a>
+        <a class="btn-primary" id="invoiceExample" href="https://a3152557994-ship-it.github.io/invoice-a4/" target="_blank" rel="noopener noreferrer" data-hub-en="Try the invoices" data-hub-zh="试四张样票">试四张样票</a>
+        <a class="btn-secondary" href="#iosNativeZone" id="claimVaultBtn" data-hub-en="App previews" data-hub-zh="看应用和试算工具">看应用和试算工具</a>
+        <a class="btn-secondary" href="#custom-service" id="contactStudioBtn" data-hub-en="Talk to Yang He" data-hub-zh="找贺洋聊定制">找贺洋聊定制</a>
       </div>
     </section>
 
@@ -383,12 +384,12 @@
         <div class="backend-card" id="vault-pack">
           <div>
             <h3 data-hub-en="Offline downloads" data-hub-zh="离线资源包">离线资源包</h3>
-            <p>一键打包领取全站离线单文件工具合集、2026 Claude 防封实战全书（PDF/EPUB）、零断流 5 源切换脚本、6 套商业 Agent 技能包、4 套防坑补充协议与老年机免手接配置包。</p>
+            <p data-hub-en="Download either ZIP directly. For the full collection of tools, reading material, templates and phone examples, request a cloud storage link by email." data-hub-zh="下面两个压缩包可以分别下载。完整合集另有离线工具、阅读资料、模板与手机设置示例。想要合集可发邮件询问网盘链接。">下面两个压缩包可以分别下载。完整合集另有离线工具、阅读资料、模板与手机设置示例。想要合集可发邮件询问网盘链接。</p>
           </div>
           <div class="backend-actions">
-            <a class="btn-primary" href="https://a3152557994-ship-it.github.io/claude-guard/downloads/claude-code-kit.zip">直下防封脚本包 (.zip)</a>
-            <a class="btn-secondary" href="https://a3152557994-ship-it.github.io/agent-shipkit/downloads/agent-shipkit-full.zip">直下 6 套 Agent 技能包</a>
-            <a class="btn-secondary" href="mailto:3152557994@qq.com?cc=a3152557994@gmail.com&subject=%5B%E5%85%8D%E8%B4%B9%E9%A2%86%E7%99%BE%E5%AE%9D%E7%AE%B1%5D%20%E8%AF%B7%E5%8F%91%E5%A4%B8%E5%85%8B%2F%E7%BD%91%E7%9B%98%E5%85%A8%E5%A5%97%E7%A6%BB%E7%BA%BF%E5%B7%A5%E5%85%B7%E5%8C%85">邮件秒领夸克网盘全集</a>
+            <a class="btn-primary" href="https://a3152557994-ship-it.github.io/claude-guard/downloads/claude-code-kit.zip" data-hub-en="Scripts (ZIP)" data-hub-zh="脚本包（ZIP）">脚本包（ZIP）</a>
+            <a class="btn-secondary" href="https://a3152557994-ship-it.github.io/agent-shipkit/downloads/agent-shipkit-full.zip" data-hub-en="Six developer workflows (ZIP)" data-hub-zh="六个开发技能（ZIP）">六个开发技能（ZIP）</a>
+            <a class="btn-secondary" href="mailto:3152557994@qq.com?cc=a3152557994@gmail.com&subject=%5B%E5%85%8D%E8%B4%B9%E9%A2%86%E7%99%BE%E5%AE%9D%E7%AE%B1%5D%20%E8%AF%B7%E5%8F%91%E5%A4%B8%E5%85%8B%2F%E7%BD%91%E7%9B%98%E5%85%A8%E5%A5%97%E7%A6%BB%E7%BA%BF%E5%B7%A5%E5%85%B7%E5%8C%85" data-hub-en="Request the collection by email" data-hub-zh="发邮件索取合集链接">发邮件索取合集链接</a>
           </div>
         </div>
 
@@ -411,10 +412,10 @@
         <div class="backend-card" id="infra-sponsor">
           <div>
             <h3 data-hub-en="Resources and open-source support" data-hub-zh="参考资料与开源支持">参考资料与开源支持</h3>
-            <p>精选 AWS Bedrock / Google Vertex AI 合规防封云赠金申请指引、纯净静态住宅原生 ISP 避坑测评，以及 GitHub 开源仓库 Star / 社区自愿赞赏通道。</p>
+            <p data-hub-en="Check each provider for current terms. The studio may earn a commission from some of these links." data-hub-zh="第三方资料的条件可能变化，请先看服务商页面。部分推荐链接可能让工作室获得佣金。">第三方资料的条件可能变化，请先看服务商页面。部分推荐链接可能让工作室获得佣金。</p>
           </div>
           <div class="backend-actions">
-            <a class="btn-secondary" href="https://a3152557994-ship-it.github.io/claude-guard/#guides" target="_blank" rel="noopener">☁️ 合规云与静态住宅网络指南 →</a>
+            <a class="btn-secondary" href="https://a3152557994-ship-it.github.io/claude-guard/#guides" target="_blank" rel="noopener" data-hub-en="Cloud and networking resources →" data-hub-zh="查看云服务与网络资料 →">查看云服务与网络资料 →</a>
             <a class="btn-secondary" href="https://github.com/a3152557994-ship-it" target="_blank" rel="noopener" data-hub-en="Yang He on GitHub" data-hub-zh="贺洋的 GitHub">贺洋的 GitHub</a>
           </div>
         </div>
@@ -516,24 +517,24 @@
     export const PUBLIC_SPKI_BASE64 = "MCowBQYDK2VwAyEAP5NCVP7CT0tgaGLSGMe4r87SjYRWTM6gN6igBZYSXys=";
 
     export const TOOLS = [
-      { id: "00", slug: "claude-guard", cat: "dev", zh: "Claude Guard · 封号风险10秒体检 + 5源切换 + 无限防丢备份", en: "Claude Guard · Ban-Risk Radar, Bedrock Switcher & MV3 Vault", descZh: "纯本地检测机房ASN/时区错位/WebRTC穿透，一键生成Claude Code防遥测与Bedrock配置，附MV3无限对话本地加密备份插件。", descEn: "10-sec local ban-risk radar, Claude Code 5-source switcher & unlimited MV3 chat backup vault.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "21", slug: "call-guard", cat: "life", zh: "免手接 CallGuard · 手机声控免提 & 亲情白名单自动接听配置台", en: "CallGuard · Hands-Free Voice & Family Whitelist Speaker Configurator", descZh: "查荣耀Magic6/华为/小米/OV/iPhone隐藏声控接听开关，免费直出家人白名单自动免提、微信语音免提与摇晃挂断完整配置包。", descEn: "Unlock hidden voice-answer & download full family-whitelist auto-speaker + shake-to-hangup kit free.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "01", slug: "agent-guard", cat: "dev", zh: "Agent-Guard · AI 算力透视与死循环自动熔断器", en: "Agent-Guard · Token X-Ray & Loop Circuit Breaker", descZh: "零依赖扫描 Claude Code / Codex / Antigravity 会话成本热力图，免费开启 watch 自动 SIGSTOP 拦截死循环。", descEn: "Zero-dep local token audit & automated SIGSTOP circuit breaker for runaway coding agents.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "02", slug: "geo-doctor", cat: "b2b", zh: "GEO-Doctor · ChatGPT 商铺可见度体检与一键修复包", en: "GEO-Doctor · AI Search Visibility & llms.txt Repair Kit", descZh: "12 项 AI 搜索推荐度评分，免费下载完整专属 llms.txt、robots.txt 与零报错 JSON-LD 修复包（另供人工代部署）。", descEn: "12-point ChatGPT visibility audit + free instant llms.txt & Schema repair bundle.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "03", slug: "idphoto-kb", cat: "life", zh: "公考教资证件照裁剪与精准卡 KB 压缩器", en: "IDPhoto-KB · Exact KB Exam Photo Compressor", descZh: "295×413px 精准锁定 15–28KB 区间，纯前端防穿洞换底 + 6寸8连冲印排版高清无水印免费直出。", descEn: "100% local exam ID photo cropper, background swapper & watermark-free 8-up print layout.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "00", slug: "claude-guard", cat: "dev", zh: "Claude Guard · 环境检查说明", en: "Claude Guard · Environment notes", descZh: "了解浏览器和网络环境的检查项目。检查结果不能代表平台对账号的判断。", descEn: "Review browser and network checks. They cannot tell you how a service will treat an account.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "21", slug: "call-guard", cat: "life", zh: "免手接 · 查看手机通话设置", en: "CallGuard · Call settings", descZh: "先选手机型号，确认陌生来电会不会被自动接通或外放。不同系统版本的选项可能不同。", descEn: "Check the options for your device. Before enabling hands-free calls, check whether unknown callers could be answered.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "01", slug: "agent-guard", cat: "dev", zh: "查看 AI 编程任务用量", en: "Agent Guard · Review usage", descZh: "同一条报错出现了几次？查看本机会话记录，再决定是否需要提醒或暂停。", descEn: "Look for repeated errors in local coding sessions before deciding whether to pause a task.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "02", slug: "geo-doctor", cat: "b2b", zh: "网站在搜索里能看清吗？", en: "GEO Doctor · Site checks", descZh: "核对网页的索引设置和结构化数据。检查结果不代表搜索排名或收录承诺。", descEn: "Check indexing settings and structured data. These checks cannot guarantee visibility or ranking.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "03", slug: "idphoto-kb", cat: "life", zh: "寸照精压 · 照片裁剪与压缩", en: "IDPhoto KB · Resize a photo", descZh: "按报名页面的要求设置像素、背景和文件大小。导出后还要自己核对清晰度。", descEn: "Set the requested dimensions and file size, change the background and inspect the result before submitting.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
       { id: "04", slug: "store-radar-mcp", cat: "dev", zh: "Store Radar · 从差评找产品机会", en: "Store Radar · Search low-rated app reviews", descZh: "先搜一个品类，核对评论原文与来源。网页样例免绑卡。付费工具另购，订阅方案会自动续费。", descEn: "Try a category and check the source reviews. The web sample needs no card. Paid plans are optional and the subscription renews automatically.", priceZh: "免费样例 · 可选付费", priceEn: "Free sample · Paid plans" },
-      { id: "05", slug: "edge-table-cleaner", cat: "doc", zh: "网页复杂表格一键清洗转标准 Excel 工具与插件", en: "Edge Table Cleaner · HTML Table to Clean XLSX", descZh: "展开跨行跨列合并单元格、剥离千分位与货币符、跨分页多表纵向合并零上传免费无限导出。", descEn: "Unmerge complex rowspan/colspan DOM tables & multi-page tables into clean XLSX/CSV free.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "07", slug: "seal-pdf", cat: "doc", zh: "真透明底手写签字抠图与合同骑缝章工具", en: "Seal-PDF · Transparent Signature & Straddle Stamp", descZh: "纸面实拍签名秒变真 Alpha 高清无水印透明 PNG，支持合同拖拽盖章与多页骑缝章自动切分免费导出。", descEn: "Watermark-free adaptive alpha signature extraction & multi-page straddle stamp splitter.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "08", slug: "invoice-a4", cat: "doc", zh: "电子发票唯一号查重台账与 A4 一页两张报销拼版", en: "Invoice-A4 · Dedup Ledger & 2-Up A4 Print Builder", descZh: "免登录零上传，20位全电发票无限张数精准防重排雷，一键免费导出财务台账与省纸双联打印版。", descEn: "Unlimited zero-login invoice deduplication ledger & 2-per-page A4 reimbursement sheet.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "10", slug: "island-prompter", cat: "life", zh: "贴紧灵动岛防飘眼悬浮提词器 + 真画中画跟读", en: "Island-Prompter · Camera-Line PiP Voice Teleprompter", descZh: "顶边锁死眼神防乱飘，原生画中画无限时长悬浮在任意相机/直播软件上方，支持本地语音跟读与镜像。", descEn: "Unlimited floating Picture-in-Picture teleprompter with local Web Speech voice tracking.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "16", slug: "opc-tools/smb-contract-guard", cat: "doc", zh: "小微商家租赁/外包/带货合同 12 大霸王条款排雷器", en: "SMB Contract Guard · 12 Unfair Clause Scanner", descZh: "粘贴合同秒级标红不对等陷阱条款，免费查看全部 12 类微信商业谈判话术并下载 4 套优先效力补充协议。", descEn: "100% free local contract unfair-clause highlighter + all negotiation rewrites & 4 templates.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "17", slug: "agent-shipkit", cat: "dev", zh: "Agent-ShipKit · Claude/Cursor 独立开发实战 6 套技能包", en: "Agent-ShipKit · 6 Production Agent Skills & CLI Kit", descZh: "全套 6 个 SKILL.md 工作流与零依赖 CLI 工程脚本（差评挖掘、GEO 生成、定价架构、冷启动宣发）免费打包直下。", descEn: "All 6 production SKILL.md workflows + zero-dep CLI scripts downloadable in full ZIP for free.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "18", slug: "shopify-faq-geo", cat: "b2b", zh: "Shopify 买家差评疑虑转动态 FAQ + 多语种 Liquid 注入器", en: "Shopify FAQ-GEO · Review Objection to Liquid & Schema", descZh: "聚类评论 6 大购买阻力，免费直出英/美/德/日四语种消除顾虑 Q&A、FAQPage Schema 与 OS 2.0 .liquid 组件。", descEn: "Free EN/DE/JP conversion FAQs, JSON-LD & Shopify OS 2.0 Liquid generator from raw reviews.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "20", slug: "bid-docx-checker", cat: "b2b", zh: "标书排雷王 · 招投标 .docx 废标项纯本地交叉核验器", en: "BidGuard · Offline .docx Tender Disqualification Checker", descZh: "断网内存解压 .docx，免费全量抓出大小写金额分位差错、页眉串名、工期冲突与漏填项并导出整改清单。", descEn: "100% free browser-local .docx parser catching all RMB amount mismatches, header leaks & conflicts.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "05", slug: "edge-table-cleaner", cat: "doc", zh: "整理跨行、跨页表格", en: "Clean tables for Excel or CSV", descZh: "把合并的单元格展开，去掉分页后重复的表头，核对编号和金额再导出。", descEn: "Expand merged cells and remove repeated headers across pages. Check identifiers and amounts before export.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "07", slug: "seal-pdf", cat: "doc", zh: "签名位置与多页 PDF 预览", en: "Seal-PDF · Preview placement", descZh: "用空白样稿先试位置。处理获授权的文件和签名时，逐页确认没有遮住文字。", descEn: "Try a blank sample first. Use only authorized documents and signatures. Check every page before exporting.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "08", slug: "invoice-a4", cat: "doc", zh: "四张样票，哪张重复了？", en: "Invoice-A4 · Find the duplicate", descZh: "核对四张模拟发票的票号和金额，再导出 A4 拼版和 CSV 台账。", descEn: "Compare invoice numbers and amounts in four sample entries, then export a PDF or CSV ledger.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "10", slug: "island-prompter", cat: "life", zh: "灵动提词 · 把台词放到镜头旁", en: "IslandPrompter · Rehearse on camera", descZh: "先试读两句，对照视线调整位置和速度。语音跟读和画中画需要浏览器支持。", descEn: "Read two lines and adjust the position and pace. Speech following and picture-in-picture depend on the browser.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "16", slug: "opc-tools/smb-contract-guard", cat: "doc", zh: "合同阅读与条款核对", en: "Review sample contract wording", descZh: "用示例找出值得追问的付款条件和责任条款。结果仅作阅读提示，请自行核对原文。", descEn: "Review sample wording about payments and responsibilities. Use the prompts as a reading aid and check the original.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "17", slug: "agent-shipkit", cat: "dev", zh: "开发技能与检查清单", en: "Agent ShipKit · Six workflows", descZh: "先看一份技能说明，核对输入、输出和检查步骤，再决定要不要下载其余五份。", descEn: "Start with one guide and its checklist. The full package also includes Node.js command-line tools.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "18", slug: "shopify-faq-geo", cat: "b2b", zh: "从评论整理店铺常见问题", en: "Draft a Shopify FAQ from reviews", descZh: "从示例评论找出反复出现的问题。确认商品参数和售后条件，再导出多语言问答。", descEn: "Group recurring questions in sample reviews. Verify specifications and return terms before exporting draft answers.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "20", slug: "bid-docx-checker", cat: "b2b", zh: "标书里的旧项目名还在吗？", en: "BidGuard · Check a Word bid", descZh: "打开示例标书，对照采购人、工期和金额。导出的清单只提示疑点，仍需人工核对。", descEn: "Inspect a sample .docx bid for inconsistent names, dates and totals. Verify each flagged item in the original.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
       { id: "11", slug: "paper-clean", cat: "doc", zh: "净卷宝 · 试卷去笔迹与错题排版", en: "PaperClean · Clean and reprint worksheets", descZh: "用示例卷对照去笔迹前后，给错题留出答题空白，再排成 A4。彩色题干也可能变淡，打印前请核对原图。", descEn: "Try a sample worksheet, fade pen marks and add room for answers. Compare colored print with the original before printing on A4.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "12", slug: "exam-trap-cards", cat: "life", zh: "公考事业编行测申论「高频命题人陷阱」速刷闪卡库", en: "Exam Trap Cards · Civil-Service High-Frequency Trap Deck", descZh: "免费全开全量高频偷换概念、绝对化表述与时间线陷阱闪卡，支持错题收藏与考前冲刺离线背诵导出。", descEn: "Full unlocked civil-service exam trap flashcards with offline review & mistake deck export.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "14", slug: "silicon-brief", cat: "dev", zh: "Silicon Brief · 硅谷 AI 创投与开源趋势双语极速内参", en: "Silicon Brief · Bilingual AI & Indie Hacker Intelligence", descZh: "聚合 HN / GitHub Trending / 产品变现拆解信号，支持全量存档检索、Markdown 简报导出与 RSS 订阅。", descEn: "Full bilingual AI founder signal feed with archive search, Markdown export & RSS.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
-      { id: "15", slug: "safari-clean-speed", cat: "life", zh: "Safari 网页清爽净化与全网视频任意倍速脚本生成器", en: "Safari Clean & Speed · Userscript & Rule Customizer", descZh: "免装臃肿插件，一键免费定制 iOS/macOS Safari 去弹窗横幅、解除复制限制与 0.5x–16x 快捷键倍速脚本。", descEn: "Free custom iOS/macOS Safari userscript builder for clean reading, copy unlock & video speed.", priceZh: "¥0 免费全开", priceEn: "100% Free" }
+      { id: "12", slug: "exam-trap-cards", cat: "life", zh: "考公与教资错题练习", en: "Review missed exam questions", descZh: "做一道题，看看容易混淆的选项，再去错题本重练。进度保存在当前浏览器。", descEn: "Try a question and revisit mistakes. Progress is saved in this browser. Questions are in Chinese.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "14", slug: "silicon-brief", cat: "dev", zh: "中英文科技简报", en: "Silicon Brief · Bilingual notes", descZh: "查找往期文章，切换语言或听读。需要做笔记时，可导出 Markdown。", descEn: "Search past notes, switch language or listen. Export Markdown for your own notes.", priceZh: "¥0 免费全开", priceEn: "100% Free" },
+      { id: "15", slug: "safari-clean-speed", cat: "life", zh: "Safari 阅读与视频控制", en: "Safari reading and video controls", descZh: "用示例试试整理正文、改变播放速度和摘录笔记。具体功能取决于网页和设备。", descEn: "Try reading, changing playback speed and clipping a note. Features vary by page and device.", priceZh: "¥0 免费全开", priceEn: "100% Free" }
     ];
 
     const CAT_META = [

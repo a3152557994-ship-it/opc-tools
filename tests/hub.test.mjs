@@ -94,3 +94,19 @@ test("hub lists 18 tools, separates app availability and pricing, and keeps the 
   const pubKey = crypto.createPublicKey({ key: Buffer.from(EXPECTED_PUBLIC_SPKI, "base64"), format: "der", type: "spki" });
   assert.equal(pubKey.asymmetricKeyType, "ed25519");
 });
+
+test("the introductory task uses the live invoice demo and preserves the product boundaries", () => {
+  const read = file => fs.readFileSync(path.join(root, file), "utf8");
+  const html = read("docs/index.html");
+  const guide = read("README.md");
+  assert.match(html, /id="invoiceExample" href="https:\/\/a3152557994-ship-it\.github\.io\/invoice-a4\/"/);
+  assert.match(html, /Try the invoices/);
+  assert.match(html, /不能用于报销/);
+  assert.match(html, /Request the collection by email/);
+  assert.doesNotMatch(html, /邮件秒领/);
+  assert.match(guide, /四张模拟发票/);
+  assert.match(guide, /按票号查重后保留三张/);
+  assert.match(guide, /内购或订阅/);
+  assert.match(guide, /佣金/);
+  assert.doesNotMatch(guide, /全站.*100% 免费/);
+});
